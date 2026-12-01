@@ -1,4 +1,10 @@
 
+<img width="1672" height="941" alt="Houdini Camera Clip Splitter Tutorial Board" src="https://github.com/user-attachments/assets/9e3d4cd8-bbb4-443b-8fbe-e982756c718a" />
+
+<img width="1344" height="756" alt="Houdini Camera Clip Splitter" src="https://github.com/user-attachments/assets/17bfad44-b6aa-43b6-a4a2-8ad848faecf8" />
+
+
+
 # Camera Clip Splitter – Houdini Solaris
 ### User Guide & Tutorial
 
