@@ -1,11 +1,6 @@
-# Camera-Clip-Splitter
-Houdini Solaris tool for USD camera frustum visualization and clipping range management with adjustable FG/MG/BG Splitter
-
 
 # Camera Clip Splitter – Houdini Solaris
 ### User Guide & Tutorial
-
-**Created by Pramod G**
 
 ## 1. Introduction
 
@@ -254,30 +249,3 @@ The generated geometry uses USD Guide purpose for viewport visualization.
 - Recheck the camera clipping range after making adjustments.
 
 ---
-
-## 7. Technical Information
-
-**Developed Using:**
-- SideFX Houdini Solaris
-- Python
-- Pixar USD
-- Houdini Python API
-- USD Geometry API
-
-**Main USD Components:**
-- USD Xform
-- USD BasisCurves
-- USD Mesh
-- USD Camera
-
-**Author:** Pramod G
-
----
-
-## 8. Credits
-
-Camera Clip Splitter is a custom tool developed to simplify camera clipping visualization and improve camera depth management workflows in Houdini Solaris.
-
-**Created by Pramod G**
-
-
